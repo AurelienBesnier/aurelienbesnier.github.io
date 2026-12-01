@@ -22,6 +22,11 @@ body {
   color: #ffffff;
 }
 
+table, th, td {
+  border:1px solid black;
+  max-width: 800px;text-align: center;
+}
+
 .alert {
   padding: 5px;
   background-color: #f4c136;
